@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-11-15-biography-v6",
+  "version": "2026-12-01-publications-v7",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -7,7 +7,7 @@ window.SITE_CONTENT = {
     "heroTitle": "Binghong Li",
     "photo": "assets/binghong-li.jpg",
     "email": "libinghong84@gmail.com",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-01",
     "footer": "(c) 2026 Binghong Li",
     "heroKicker": "PhD Candidate · University of Macau",
     "heroSummary": "Binghong Li is a PhD candidate at the University of Macau. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
@@ -52,8 +52,32 @@ window.SITE_CONTENT = {
       "shortTitle": "Econometrics"
     }
   ],
-  "papersIntro": "Research on digital platforms, information, and market behavior. Read papers at the publisher or open available working-paper PDFs.",
+  "papersIntro": "",
   "papers": [
+    {
+      "id": "greener-loans-hidden-climate-risk",
+      "year": "2026",
+      "topic": "markets",
+      "topicLabel": "Climate Finance",
+      "status": "Journal Article | Published",
+      "title": "Greener Loans, Hidden Climate Risk",
+      "meta": "Binghong Li, Alan An Zheng, Yihan Wang | Finance Research Letters 114 (2026), 111130",
+      "doi": "10.1016/j.frl.2026.111130",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
+      "overview": "",
+      "tags": []
+    },
+    {
+      "id": "when-technology-changes-what-employers-ask-for",
+      "topic": "labor",
+      "topicLabel": "Labor Economics",
+      "status": "Journal Article | Forthcoming",
+      "title": "When Technology Changes What Employers Ask For: Evidence from China",
+      "meta": "Binghong Li | Applied Economics Letters (forthcoming)",
+      "doi": "10.1080/13504851.2026.2773559",
+      "overview": "",
+      "tags": []
+    },
     {
       "id": "algorithmic-window-dressing",
       "year": "2026",
@@ -90,7 +114,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Markets",
       "status": "Journal Article | Forthcoming",
       "title": "From Message to Portfolio: Broker Attention, Trading, and Position Persistence",
-      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review",
+      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review (forthcoming)",
       "overview": "This study examines how broker attention relates to trading and the persistence of portfolio positions.",
       "tags": [
         "Broker attention",
@@ -103,7 +127,7 @@ window.SITE_CONTENT = {
       "topicLabel": "International Trade",
       "status": "Working Paper | Under Revision",
       "title": "Export More or Export Better? Evidence from China's Cross-Border E-Commerce Pilot Zones",
-      "meta": "Binghong Li, Yihan Wang | Economic Modelling",
+      "meta": "Binghong Li, Yihan Wang | Working paper",
       "overview": "Examines export quantity and export quality in the context of China's Cross-Border E-Commerce Pilot Zones.",
       "tags": [
         "Cross-border e-commerce",
@@ -117,7 +141,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Digital Platforms",
       "status": "Working Paper | Under Revision",
       "title": "Better Informed, Worse Off?",
-      "meta": "Binghong Li | Managerial and Decision Economics (MDE)",
+      "meta": "Binghong Li | Working paper",
       "overview": "This paper studies how transaction commissions shape a marketplace’s pricing of AI demand forecasts. It examines sellers’ information acquisition, price competition, and welfare, with numerical analysis informed by Xianyu records.",
       "pdf": "assets/papers/better-informed-worse-off.pdf",
       "tags": [

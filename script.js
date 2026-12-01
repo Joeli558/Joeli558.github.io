@@ -215,15 +215,13 @@ function renderMoments(content) {
 }
 
 const PAPER_CATEGORIES = [
-  ["published", "Published"],
-  ["forthcoming", "Forthcoming"],
+  ["published", "Publications"],
   ["working", "Working Papers"],
 ];
 
 function paperCategory(paper) {
   const status = paper.status || "";
-  if (/\bpublished\b/i.test(status)) return "published";
-  if (/\bforthcoming\b/i.test(status)) return "forthcoming";
+  if (/\b(published|forthcoming|accepted)\b/i.test(status)) return "published";
   return "working";
 }
 
@@ -289,36 +287,20 @@ function renderPapers(content) {
       ...(paper.tags || []),
     ].join(" ");
 
-    if (paper.year) card.append(createElement("div", "paper-year", paper.year));
     const body = createElement("div", "paper-body");
-    body.append(createElement("p", "paper-status", paper.status || ""));
-    body.append(createElement("h4", "paper-title", paper.title || ""));
-    body.append(createElement("p", "paper-meta", paper.meta || ""));
-    body.append(createElement("p", "", paper.overview || ""));
-
-    const tags = createElement("div", "tag-row");
-    (paper.tags || []).forEach((tag) => tags.append(createElement("span", "", tag)));
-    body.append(tags);
-
-    const actions = createElement("div", "paper-actions");
+    const title = createElement("h4", "paper-title");
     const doi = paper.doi?.trim();
-    const pdf = paper.pdf?.trim();
-    const readUrl = pdf || (doi ? `https://doi.org/${doi}` : "");
+    const readUrl = paper.url?.trim() || paper.pdf?.trim() || (doi ? `https://doi.org/${doi}` : "");
     if (readUrl) {
-      const readLink = createElement("a", "button paper-read-link");
-      readLink.href = readUrl;
-      readLink.target = "_blank";
-      readLink.rel = "noopener noreferrer";
-      readLink.setAttribute("aria-label", `${pdf ? "Read PDF" : "Read paper"}: ${paper.title}`);
-      readLink.append(createElement("span", "", pdf ? "Read PDF" : "Read paper"));
-      readLink.append(createSvgIcon("M7 17 17 7M7 7h10v10", "paper-read-icon"));
-      actions.append(readLink);
+      const link = createElement("a", "paper-title-link", paper.title || "");
+      link.href = readUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      title.append(link);
+    } else {
+      title.textContent = paper.title || "";
     }
-    const detailLink = createElement("a", "button paper-detail-link", "View details");
-    detailLink.href = `paper.html?id=${encodeURIComponent(paper.id || paper.title || "")}`;
-    actions.append(detailLink);
-    body.append(actions);
-
+    body.append(title, createElement("p", "paper-meta", paper.meta || ""));
     card.append(body);
     groups.get(card.dataset.category).append(card);
   });

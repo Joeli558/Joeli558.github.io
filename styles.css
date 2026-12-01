@@ -1720,3 +1720,56 @@ h3 {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Plain citations for publications and working papers. */
+.paper-section .paper-group-list {
+  gap: 0;
+}
+
+.experience .paper-section .paper-card {
+  display: block;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.paper-section .paper-body {
+  padding: 18px 0;
+}
+
+.paper-section .paper-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.paper-title-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.paper-title-link:hover {
+  color: var(--teal);
+  text-decoration-color: currentColor;
+}
+
+.paper-title-link:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+}
+
+.paper-section .paper-meta {
+  margin: 6px 0 0;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.paper-section .paper-group-count {
+  display: none;
+}
