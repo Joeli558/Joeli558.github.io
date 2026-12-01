@@ -1,54 +1,21 @@
-# Binghong Li Academic Site
+# Binghong Li Academic Website
 
-This is a static personal academic website for Binghong Li. It is designed to be public, open access, and indexable by search engines.
+A static academic website at https://joeli558.github.io/, published by GitHub Pages from `main`.
 
-Public GitHub Pages domain:
-
-```text
-https://joeli558.github.io/
-```
+The site uses a white background, serif typography, a small portrait, plain navigation links, and citation lists. Research, publications, working papers, education, and writing appear on a single page. There are no animations, galleries, gradients, theme controls, or external frontend dependencies.
 
 ## Files
 
-- `index.html`: page content and structure
-- `styles.css`: responsive visual design
-- `script.js`: paper filtering, mobile navigation, and theme toggle
-- `assets/`: profile photo and visual assets
-- `robots.txt`: allows public crawling
-- `vercel.json`: simple static hosting configuration
+- `index.html`: homepage with readable static content
+- `styles.css`: shared responsive and print styles for all pages
+- `script.js`: renders published content or the current browser's editing preview
+- `content/site-content.js`: profile and research content
+- `paper.html` and `paper.js`: individual paper citations and reading links
+- `admin.html` and `admin.js`: existing browser-based content editor
+- `assets/`: portrait, paper PDFs, and retained photographs
 
-## Admin
+## Editing
 
-- Admin page: `admin.html`
-- Password: `libinghong123`
-- The admin can edit profile text, research interests, papers, education, and public files.
-- On static hosting, admin changes are first saved to the current browser preview. Use `Export site-content.js`, replace `content/site-content.js`, and redeploy to make the changes public for all visitors.
+Use the editor at `admin.html` to update the profile, papers, education, and writing. Save Preview applies changes in the current browser. Export `site-content.js`, replace `content/site-content.js`, and publish through `main` to update the public website. Keep the static content in `index.html` consistent with the published data so that the page remains readable without JavaScript.
 
-## Background Images
-
-- `assets/background-auditorium.jpg`: homepage hero background
-- `assets/background-classroom.jpg`: education section and admin login background
-
-## Public Access Notes
-
-- The page uses public metadata and `robots.txt` allows indexing.
-- There is no login, paywall, or private data requirement.
-- Deploy the `academic-site` folder to the GitHub repository `Joeli558.github.io`.
-- Contact email is set to `libinghong84@gmail.com`.
-
-## Vercel Deployment
-
-This workspace includes `scripts/deploy_academic_site_vercel.py`, which deploys the site through the Vercel REST API without requiring the local Vercel CLI.
-
-Required:
-
-- Set `VERCEL_TOKEN` in the shell environment.
-- If deploying to a team, also set `VERCEL_TEAM_ID` or `VERCEL_TEAM_SLUG`.
-- Provide the domain name when running the script.
-
-Example:
-
-```powershell
-$env:VERCEL_TOKEN="..."
-python scripts/deploy_academic_site_vercel.py --domain example.com --domain www.example.com
-```
+The publication list includes published and accepted articles; forthcoming entries retain their status in the citation. Working papers appear in a separate list. Paper titles link to a publisher page, DOI, or available PDF.

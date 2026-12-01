@@ -90,12 +90,9 @@ function renderProfileForm() {
   container.innerHTML = "";
   [
     ["Name", "profile.name"],
-    ["Brand mark", "profile.brandMark"],
-    ["Navigation subtitle", "profile.navSubtitle"],
-    ["Hero kicker", "profile.heroKicker"],
-    ["Hero title", "profile.heroTitle"],
-    ["Hero summary", "profile.heroSummary", 4],
-    ["Profile card summary", "profile.cardSummary", 3],
+    ["Role and institution", "profile.heroKicker"],
+    ["Biography", "profile.heroSummary", 4],
+    ["Biography, second paragraph", "profile.cardSummary", 3],
     ["Profile photo path", "profile.photo"],
     ["Email", "profile.email", 0, "email"],
     ["Last updated", "profile.lastUpdated"],
@@ -128,9 +125,6 @@ const listSchemas = {
     fields: [
       ["title", "Title"],
       ["description", "Description", 3],
-      ["shortTitle", "Short button label (optional)"],
-      ["focus", "Visual focus word"],
-      ["search", "Related publications keyword"],
     ],
   },
   papers: {
@@ -150,15 +144,12 @@ const listSchemas = {
     fields: [
       ["id", "Detail page ID"],
       ["year", "Year"],
-      ["topic", "Filter key"],
-      ["topicLabel", "Filter label"],
       ["status", "Status"],
       ["title", "Title"],
       ["meta", "Authors and venue", 2],
       ["doi", "DOI identifier"],
+      ["url", "Publisher URL"],
       ["pdf", "Full-text PDF URL"],
-      ["overview", "Overview", 4],
-      ["tags", "Tags, comma-separated"],
     ],
   },
   education: {

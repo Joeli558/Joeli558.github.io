@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>Admin | Binghong Li Academic Website</title>
-    <link rel="stylesheet" href="styles.css?v=publications-v7">
+    <link rel="stylesheet" href="styles.css?v=classic-v8">
   </head>
   <body class="admin-body">
+    <header class="admin-top"><a href="index.html">Binghong Li</a><span>Website editor</span></header>
     <main class="admin-shell">
       <section class="admin-login" data-login-panel>
         <div class="admin-login-card">
@@ -29,9 +30,9 @@
         <header class="admin-header">
           <div>
             <p class="eyebrow">Website Admin</p>
-            <h1>Content Manager</h1>
+            <h1>Edit website</h1>
             <p>
-              Save changes for local preview, then export `site-content.js` for public deployment.
+              Save a preview, then export the content file to publish your changes.
             </p>
           </div>
           <div class="admin-header-actions">
@@ -113,8 +114,8 @@
           <article class="admin-card publish-card">
             <h2>Publish</h2>
             <p>
-              `Save Preview` changes the site in this browser. To make changes public for everyone,
-              export `site-content.js`, replace `academic-site/content/site-content.js`, and redeploy.
+              Save Preview changes the site in this browser. To make changes public for everyone,
+              export <code>site-content.js</code>, replace <code>content/site-content.js</code> in the repository, and publish.
             </p>
             <div class="publish-actions">
               <button class="button primary" type="button" data-export-js>Export site-content.js</button>
@@ -130,7 +131,7 @@
       </section>
     </main>
 
-    <script src="content/site-content.js?v=publications-v7"></script>
-    <script src="admin.js"></script>
+    <script src="content/site-content.js?v=classic-v8"></script>
+    <script src="admin.js?v=classic-v8"></script>
   </body>
 </html>

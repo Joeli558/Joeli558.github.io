@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-01-publications-v7",
+  "version": "2026-12-01-classic-v8",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
