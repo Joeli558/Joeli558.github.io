@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v12",
+  "version": "2026-12-04-classic-v13",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -180,8 +180,8 @@ window.SITE_CONTENT = {
       "description": "Master of Science, with a focus on quantitative marketing."
     },
     {
-      "label": "Undergraduate Study",
-      "title": "Bachelor of Economics",
+      "label": "Bachelor of Economics",
+      "title": "Beijing Institute of Technology",
       "description": "Undergraduate training in economics."
     },
     {
