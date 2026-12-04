@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v11",
+  "version": "2026-12-04-classic-v12",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -67,7 +67,6 @@ window.SITE_CONTENT = {
         "Export sophistication",
         "Trade facilitation"
       ],
-      "selected": true,
       "field": "Economics",
       "subfield": "International Trade"
     },
@@ -86,7 +85,6 @@ window.SITE_CONTENT = {
         "Information acquisition",
         "Welfare"
       ],
-      "selected": true,
       "field": "Marketing",
       "subfield": "Platform Economics"
     },
@@ -100,7 +98,6 @@ window.SITE_CONTENT = {
       "doi": "10.1080/13504851.2026.2773559",
       "overview": "",
       "tags": [],
-      "selected": false,
       "field": "Economics",
       "subfield": "Labor Economics",
       "year": "2026"
@@ -117,7 +114,6 @@ window.SITE_CONTENT = {
       "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
       "overview": "",
       "tags": [],
-      "selected": false,
       "field": "Finance",
       "subfield": "Climate Finance"
     },
@@ -135,7 +131,6 @@ window.SITE_CONTENT = {
         "Machine-readable disclosure",
         "Russell reconstitution"
       ],
-      "selected": false,
       "field": "Finance",
       "subfield": "Financial Disclosure"
     },
@@ -151,7 +146,6 @@ window.SITE_CONTENT = {
         "Broker attention",
         "Portfolio holdings"
       ],
-      "selected": false,
       "field": "Finance",
       "subfield": "Behavioral Finance"
     },
@@ -169,7 +163,6 @@ window.SITE_CONTENT = {
         "Popularity bias",
         "Recommender systems"
       ],
-      "selected": false,
       "field": "Marketing",
       "subfield": "Recommender Systems"
     }
