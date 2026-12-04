@@ -156,3 +156,5 @@ button:hover, .button:hover { background: #eee; color: #242424; }
   a { color: #000; }
   li, .education-list > div { break-inside: avoid; }
 }
+
+.citation-field { margin: 3px 0 0; color: #555; font-size: 0.875rem; font-style: italic; }
