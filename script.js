@@ -45,6 +45,7 @@ function renderPapers(papers, selector) {
     const title = element("p", "citation-title");
     title.append(linkedTitle(paper.title, paperLink(paper)));
     item.append(title, element("p", "citation-meta", paper.meta || ""));
+    if (paper.field) item.append(element("p", "citation-field", [paper.field, paper.subfield].filter(Boolean).join(" · ")));
     return item;
   }));
 }
@@ -82,9 +83,12 @@ if (content) {
   );
   const isPublication = (paper) => /\b(published|forthcoming|accepted)\b/i.test(paper.status || "");
   const papers = content.papers || [];
-  renderPapers(papers.filter((paper) => isPublication(paper) && paper.selected), "[data-publications]");
+  renderPapers(papers.filter((paper) => paper.selected), "[data-publications]");
   renderPapers(papers.filter((paper) => isPublication(paper) && !paper.selected), "[data-other-publications]");
-  renderPapers(papers.filter((paper) => !isPublication(paper)), "[data-working-papers]");
+  const otherWorking = papers.filter((paper) => !paper.selected && !isPublication(paper));
+  renderPapers(otherWorking, "[data-working-papers]");
+  const workingSection = document.querySelector("#working-papers");
+  if (workingSection) workingSection.hidden = otherWorking.length === 0;
   document.querySelector("[data-education-list]")?.replaceChildren(
     ...(content.education || []).map((education) => {
       const entry = element("div");
