@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v14",
+  "version": "2026-12-04-classic-v15",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -60,7 +60,7 @@ window.SITE_CONTENT = {
       "topicLabel": "International Trade",
       "status": "Working Paper | Minor Revision",
       "title": "Export More or Export Better? Evidence from China's Cross-Border E-Commerce Pilot Zones",
-      "meta": "Binghong Li, Yihan Wang | Minor revision, Economic Modelling (ABS 2; SSCI Q1)",
+      "meta": "Binghong Li, Yihan Wang | Minor revision, Economic Modelling | ABS 2 · JCR Q1",
       "overview": "Studies whether cross-border e-commerce pilot-zone designation changes export scale or product composition in Guangdong.",
       "tags": [
         "Cross-border e-commerce",
@@ -77,7 +77,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Digital Platforms",
       "status": "Working Paper | Under Revision",
       "title": "Better Informed, Worse Off?",
-      "meta": "Binghong Li | Under revision, Managerial and Decision Economics (ABS 2)",
+      "meta": "Binghong Li | Under revision, Managerial and Decision Economics | ABS 2 · JCR Q2",
       "overview": "This paper studies how transaction commissions shape a marketplace’s pricing of AI demand forecasts. It examines sellers’ information acquisition, price competition, and welfare, with numerical analysis informed by Xianyu records.",
       "pdf": "assets/papers/better-informed-worse-off.pdf",
       "tags": [
@@ -95,7 +95,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Labor Economics",
       "status": "Journal Article | Published",
       "title": "When Technology Changes What Employers Ask For: Evidence from China",
-      "meta": "Binghong Li | Applied Economics Letters (2026)",
+      "meta": "Binghong Li | Applied Economics Letters (2026) | ABS 1 · JCR Q3",
       "doi": "10.1080/13504851.2026.2773559",
       "overview": "",
       "tags": [],
@@ -110,7 +110,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Climate Finance",
       "status": "Journal Article | Published",
       "title": "Greener Loans, Hidden Climate Risk",
-      "meta": "Binghong Li, Alan An Zheng, Yihan Wang | Finance Research Letters 114 (2026), 111130",
+      "meta": "Binghong Li, Alan An Zheng, Yihan Wang | Finance Research Letters 114 (2026), 111130 | ABS 2 · JCR Q1",
       "doi": "10.1016/j.frl.2026.111130",
       "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
       "overview": "",
@@ -125,7 +125,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Markets",
       "status": "Journal Article | Published",
       "title": "Algorithmic window dressing? Section-level machine readability around Russell reconstitution",
-      "meta": "Binghong Li, Arthur Walter Chen, Runzhi Guo, Shuya Lou | Finance Research Letters 108 (2026), 110485",
+      "meta": "Binghong Li, Arthur Walter Chen, Runzhi Guo, Shuya Lou | Finance Research Letters 108 (2026), 110485 | ABS 2 · JCR Q1",
       "doi": "10.1016/j.frl.2026.110485",
       "overview": "This study measures the gap in machine readability between MD&A and Risk Factors disclosures around the Russell 1000/2000 reconstitution and uses EDGAR logs to examine automated access.",
       "tags": [
@@ -141,7 +141,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Markets",
       "status": "Journal Article | Forthcoming",
       "title": "From Message to Portfolio: Broker Attention, Trading, and Position Persistence",
-      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review (forthcoming)",
+      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review (forthcoming) | JCR Q1",
       "overview": "This study examines how broker attention relates to trading and the persistence of portfolio positions.",
       "tags": [
         "Broker attention",
