@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v10",
+  "version": "2026-12-04-classic-v11",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -94,15 +94,16 @@ window.SITE_CONTENT = {
       "id": "when-technology-changes-what-employers-ask-for",
       "topic": "labor",
       "topicLabel": "Labor Economics",
-      "status": "Journal Article | Forthcoming",
+      "status": "Journal Article | Published",
       "title": "When Technology Changes What Employers Ask For: Evidence from China",
-      "meta": "Binghong Li | Applied Economics Letters (forthcoming)",
+      "meta": "Binghong Li | Applied Economics Letters (2026)",
       "doi": "10.1080/13504851.2026.2773559",
       "overview": "",
       "tags": [],
       "selected": false,
       "field": "Economics",
-      "subfield": "Labor Economics"
+      "subfield": "Labor Economics",
+      "year": "2026"
     },
     {
       "id": "greener-loans-hidden-climate-risk",
