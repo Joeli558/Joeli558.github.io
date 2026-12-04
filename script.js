@@ -45,7 +45,7 @@ function renderPapers(papers, selector) {
     const title = element("p", "citation-title");
     title.append(linkedTitle(paper.title, paperLink(paper)));
     item.append(title, element("p", "citation-meta", paper.meta || ""));
-    if (paper.field) item.append(element("p", "citation-field", [paper.field, paper.subfield].filter(Boolean).join(" · ")));
+    if (paper.subfield) item.append(element("p", "citation-field", paper.subfield));
     return item;
   }));
 }
@@ -81,14 +81,10 @@ if (content) {
       return item;
     }),
   );
-  const isPublication = (paper) => /\b(published|forthcoming|accepted)\b/i.test(paper.status || "");
   const papers = content.papers || [];
-  renderPapers(papers.filter((paper) => paper.selected), "[data-publications]");
-  renderPapers(papers.filter((paper) => isPublication(paper) && !paper.selected), "[data-other-publications]");
-  const otherWorking = papers.filter((paper) => !paper.selected && !isPublication(paper));
-  renderPapers(otherWorking, "[data-working-papers]");
-  const workingSection = document.querySelector("#working-papers");
-  if (workingSection) workingSection.hidden = otherWorking.length === 0;
+  for (const field of ["Marketing", "Economics", "Finance"]) {
+    renderPapers(papers.filter((paper) => paper.field === field), `[data-field-papers="${field}"]`);
+  }
   document.querySelector("[data-education-list]")?.replaceChildren(
     ...(content.education || []).map((education) => {
       const entry = element("div");
