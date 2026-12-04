@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-01-classic-v8",
+  "version": "2026-12-04-classic-v9",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -7,7 +7,7 @@ window.SITE_CONTENT = {
     "heroTitle": "Binghong Li",
     "photo": "assets/binghong-li.jpg",
     "email": "libinghong84@gmail.com",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-04",
     "footer": "(c) 2026 Binghong Li",
     "heroKicker": "PhD Candidate · University of Macau",
     "heroSummary": "Binghong Li is a PhD candidate at the University of Macau. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
@@ -65,7 +65,8 @@ window.SITE_CONTENT = {
       "doi": "10.1016/j.frl.2026.111130",
       "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
       "overview": "",
-      "tags": []
+      "tags": [],
+      "selected": true
     },
     {
       "id": "when-technology-changes-what-employers-ask-for",
@@ -76,7 +77,8 @@ window.SITE_CONTENT = {
       "meta": "Binghong Li | Applied Economics Letters (forthcoming)",
       "doi": "10.1080/13504851.2026.2773559",
       "overview": "",
-      "tags": []
+      "tags": [],
+      "selected": false
     },
     {
       "id": "algorithmic-window-dressing",
@@ -91,7 +93,8 @@ window.SITE_CONTENT = {
       "tags": [
         "Machine-readable disclosure",
         "Russell reconstitution"
-      ]
+      ],
+      "selected": true
     },
     {
       "id": "popularity-bias-recommenders",
@@ -106,7 +109,8 @@ window.SITE_CONTENT = {
       "tags": [
         "Popularity bias",
         "Recommender systems"
-      ]
+      ],
+      "selected": false
     },
     {
       "id": "from-message-to-portfolio",
@@ -119,7 +123,8 @@ window.SITE_CONTENT = {
       "tags": [
         "Broker attention",
         "Portfolio holdings"
-      ]
+      ],
+      "selected": true
     },
     {
       "id": "export-more-or-export-better",
@@ -127,13 +132,14 @@ window.SITE_CONTENT = {
       "topicLabel": "International Trade",
       "status": "Working Paper | Under Revision",
       "title": "Export More or Export Better? Evidence from China's Cross-Border E-Commerce Pilot Zones",
-      "meta": "Binghong Li, Yihan Wang | Working paper",
-      "overview": "Examines export quantity and export quality in the context of China's Cross-Border E-Commerce Pilot Zones.",
+      "meta": "Binghong Li, Yihan Wang | Working paper (December 2026)",
+      "overview": "Studies whether cross-border e-commerce pilot-zone designation changes export scale or product composition in Guangdong.",
       "tags": [
         "Cross-border e-commerce",
-        "Export quantity and quality",
-        "China"
-      ]
+        "Export sophistication",
+        "Trade facilitation"
+      ],
+      "selected": false
     },
     {
       "id": "better-informed-worse-off",
@@ -149,7 +155,8 @@ window.SITE_CONTENT = {
         "Platform competition",
         "Information acquisition",
         "Welfare"
-      ]
+      ],
+      "selected": false
     }
   ],
   "educationIntro": "Training in economics and quantitative marketing, followed by doctoral research at the University of Macau.",
