@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v9",
+  "version": "2026-12-04-classic-v10",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -55,78 +55,6 @@ window.SITE_CONTENT = {
   "papersIntro": "",
   "papers": [
     {
-      "id": "greener-loans-hidden-climate-risk",
-      "year": "2026",
-      "topic": "markets",
-      "topicLabel": "Climate Finance",
-      "status": "Journal Article | Published",
-      "title": "Greener Loans, Hidden Climate Risk",
-      "meta": "Binghong Li, Alan An Zheng, Yihan Wang | Finance Research Letters 114 (2026), 111130",
-      "doi": "10.1016/j.frl.2026.111130",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
-      "overview": "",
-      "tags": [],
-      "selected": true
-    },
-    {
-      "id": "when-technology-changes-what-employers-ask-for",
-      "topic": "labor",
-      "topicLabel": "Labor Economics",
-      "status": "Journal Article | Forthcoming",
-      "title": "When Technology Changes What Employers Ask For: Evidence from China",
-      "meta": "Binghong Li | Applied Economics Letters (forthcoming)",
-      "doi": "10.1080/13504851.2026.2773559",
-      "overview": "",
-      "tags": [],
-      "selected": false
-    },
-    {
-      "id": "algorithmic-window-dressing",
-      "year": "2026",
-      "topic": "markets",
-      "topicLabel": "Markets",
-      "status": "Journal Article | Published",
-      "title": "Algorithmic window dressing? Section-level machine readability around Russell reconstitution",
-      "meta": "Binghong Li, Arthur Walter Chen, Runzhi Guo, Shuya Lou | Finance Research Letters 108 (2026), 110485",
-      "doi": "10.1016/j.frl.2026.110485",
-      "overview": "This study measures the gap in machine readability between MD&A and Risk Factors disclosures around the Russell 1000/2000 reconstitution and uses EDGAR logs to examine automated access.",
-      "tags": [
-        "Machine-readable disclosure",
-        "Russell reconstitution"
-      ],
-      "selected": true
-    },
-    {
-      "id": "popularity-bias-recommenders",
-      "year": "2026",
-      "topic": "recsys",
-      "topicLabel": "Recommenders",
-      "status": "Conference Paper | Published",
-      "title": "Detection and Mitigation of Popularity Bias in E-Commerce Recommender Systems",
-      "meta": "Binghong Li, Yiheng Huang, Qian Tang | Big Data and Social Computing (BDSC 2026), Springer, CCIS 3086, pp. 221–233",
-      "doi": "10.1007/978-981-92-3734-0_16",
-      "overview": "This study combines bias diagnostics, training constraints, and re-ranking to reduce popularity bias and broaden product exposure in e-commerce recommender systems.",
-      "tags": [
-        "Popularity bias",
-        "Recommender systems"
-      ],
-      "selected": false
-    },
-    {
-      "id": "from-message-to-portfolio",
-      "topic": "markets",
-      "topicLabel": "Markets",
-      "status": "Journal Article | Forthcoming",
-      "title": "From Message to Portfolio: Broker Attention, Trading, and Position Persistence",
-      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review (forthcoming)",
-      "overview": "This study examines how broker attention relates to trading and the persistence of portfolio positions.",
-      "tags": [
-        "Broker attention",
-        "Portfolio holdings"
-      ],
-      "selected": true
-    },
-    {
       "id": "export-more-or-export-better",
       "topic": "trade",
       "topicLabel": "International Trade",
@@ -139,7 +67,9 @@ window.SITE_CONTENT = {
         "Export sophistication",
         "Trade facilitation"
       ],
-      "selected": false
+      "selected": true,
+      "field": "Economics",
+      "subfield": "International Trade"
     },
     {
       "id": "better-informed-worse-off",
@@ -156,7 +86,91 @@ window.SITE_CONTENT = {
         "Information acquisition",
         "Welfare"
       ],
-      "selected": false
+      "selected": true,
+      "field": "Marketing",
+      "subfield": "Platform Economics"
+    },
+    {
+      "id": "when-technology-changes-what-employers-ask-for",
+      "topic": "labor",
+      "topicLabel": "Labor Economics",
+      "status": "Journal Article | Forthcoming",
+      "title": "When Technology Changes What Employers Ask For: Evidence from China",
+      "meta": "Binghong Li | Applied Economics Letters (forthcoming)",
+      "doi": "10.1080/13504851.2026.2773559",
+      "overview": "",
+      "tags": [],
+      "selected": false,
+      "field": "Economics",
+      "subfield": "Labor Economics"
+    },
+    {
+      "id": "greener-loans-hidden-climate-risk",
+      "year": "2026",
+      "topic": "markets",
+      "topicLabel": "Climate Finance",
+      "status": "Journal Article | Published",
+      "title": "Greener Loans, Hidden Climate Risk",
+      "meta": "Binghong Li, Alan An Zheng, Yihan Wang | Finance Research Letters 114 (2026), 111130",
+      "doi": "10.1016/j.frl.2026.111130",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016569",
+      "overview": "",
+      "tags": [],
+      "selected": false,
+      "field": "Finance",
+      "subfield": "Climate Finance"
+    },
+    {
+      "id": "algorithmic-window-dressing",
+      "year": "2026",
+      "topic": "markets",
+      "topicLabel": "Markets",
+      "status": "Journal Article | Published",
+      "title": "Algorithmic window dressing? Section-level machine readability around Russell reconstitution",
+      "meta": "Binghong Li, Arthur Walter Chen, Runzhi Guo, Shuya Lou | Finance Research Letters 108 (2026), 110485",
+      "doi": "10.1016/j.frl.2026.110485",
+      "overview": "This study measures the gap in machine readability between MD&A and Risk Factors disclosures around the Russell 1000/2000 reconstitution and uses EDGAR logs to examine automated access.",
+      "tags": [
+        "Machine-readable disclosure",
+        "Russell reconstitution"
+      ],
+      "selected": false,
+      "field": "Finance",
+      "subfield": "Financial Disclosure"
+    },
+    {
+      "id": "from-message-to-portfolio",
+      "topic": "markets",
+      "topicLabel": "Markets",
+      "status": "Journal Article | Forthcoming",
+      "title": "From Message to Portfolio: Broker Attention, Trading, and Position Persistence",
+      "meta": "Binghong Li, Xiaoting Huang, Runzhi Guo | Borsa Istanbul Review (forthcoming)",
+      "overview": "This study examines how broker attention relates to trading and the persistence of portfolio positions.",
+      "tags": [
+        "Broker attention",
+        "Portfolio holdings"
+      ],
+      "selected": false,
+      "field": "Finance",
+      "subfield": "Behavioral Finance"
+    },
+    {
+      "id": "popularity-bias-recommenders",
+      "year": "2026",
+      "topic": "recsys",
+      "topicLabel": "Recommenders",
+      "status": "Conference Paper | Published",
+      "title": "Detection and Mitigation of Popularity Bias in E-Commerce Recommender Systems",
+      "meta": "Binghong Li, Yiheng Huang, Qian Tang | Big Data and Social Computing (BDSC 2026), Springer, CCIS 3086, pp. 221–233",
+      "doi": "10.1007/978-981-92-3734-0_16",
+      "overview": "This study combines bias diagnostics, training constraints, and re-ranking to reduce popularity bias and broaden product exposure in e-commerce recommender systems.",
+      "tags": [
+        "Popularity bias",
+        "Recommender systems"
+      ],
+      "selected": false,
+      "field": "Marketing",
+      "subfield": "Recommender Systems"
     }
   ],
   "educationIntro": "Training in economics and quantitative marketing, followed by doctoral research at the University of Macau.",
