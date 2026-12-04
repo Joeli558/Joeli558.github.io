@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v13",
+  "version": "2026-12-04-classic-v14",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -58,9 +58,9 @@ window.SITE_CONTENT = {
       "id": "export-more-or-export-better",
       "topic": "trade",
       "topicLabel": "International Trade",
-      "status": "Working Paper | Under Revision",
+      "status": "Working Paper | Minor Revision",
       "title": "Export More or Export Better? Evidence from China's Cross-Border E-Commerce Pilot Zones",
-      "meta": "Binghong Li, Yihan Wang | Working paper (December 2026)",
+      "meta": "Binghong Li, Yihan Wang | Minor revision, Economic Modelling (ABS 2; SSCI Q1)",
       "overview": "Studies whether cross-border e-commerce pilot-zone designation changes export scale or product composition in Guangdong.",
       "tags": [
         "Cross-border e-commerce",
@@ -68,7 +68,8 @@ window.SITE_CONTENT = {
         "Trade facilitation"
       ],
       "field": "Economics",
-      "subfield": "International Trade"
+      "subfield": "International Trade",
+      "pdf": "assets/papers/working%20paper.pdf"
     },
     {
       "id": "better-informed-worse-off",
@@ -76,7 +77,7 @@ window.SITE_CONTENT = {
       "topicLabel": "Digital Platforms",
       "status": "Working Paper | Under Revision",
       "title": "Better Informed, Worse Off?",
-      "meta": "Binghong Li | Working paper",
+      "meta": "Binghong Li | Under revision, Managerial and Decision Economics (ABS 2)",
       "overview": "This paper studies how transaction commissions shape a marketplace’s pricing of AI demand forecasts. It examines sellers’ information acquisition, price competition, and welfare, with numerical analysis informed by Xianyu records.",
       "pdf": "assets/papers/better-informed-worse-off.pdf",
       "tags": [
