@@ -82,7 +82,8 @@ if (content) {
   );
   const isPublication = (paper) => /\b(published|forthcoming|accepted)\b/i.test(paper.status || "");
   const papers = content.papers || [];
-  renderPapers(papers.filter(isPublication), "[data-publications]");
+  renderPapers(papers.filter((paper) => isPublication(paper) && paper.selected), "[data-publications]");
+  renderPapers(papers.filter((paper) => isPublication(paper) && !paper.selected), "[data-other-publications]");
   renderPapers(papers.filter((paper) => !isPublication(paper)), "[data-working-papers]");
   document.querySelector("[data-education-list]")?.replaceChildren(
     ...(content.education || []).map((education) => {
