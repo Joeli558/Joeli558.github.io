@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v20",
+  "version": "2026-12-07-classic-v21",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -11,7 +11,7 @@ window.SITE_CONTENT = {
     "footer": "(c) 2026 Binghong Li",
     "heroKicker": "PhD Candidate · University of Macau",
     "heroSummary": "Binghong Li is a PhD candidate at the University of Macau. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
-    "cardSummary": "His research combines quantitative marketing, natural language processing, and econometrics to study how information and algorithms shape consumer behavior and market outcomes. He is particularly interested in digital platforms, recommender systems, and the economic implications of AI."
+    "cardSummary": "His research applies econometric methods to business and economic questions, with particular interests in industrial organization and the economics of artificial intelligence. He studies how information, technology, and market structure shape decisions and economic outcomes in marketing, financial markets, labor markets, and international trade."
   },
   "researchIntro": "I bring together quantitative marketing, natural language processing, and econometrics to study how information and algorithms shape decisions in digital and financial markets.",
   "momentsIntro": "Academic exchanges, classroom learning, and research communities.",
