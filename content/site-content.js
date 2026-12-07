@@ -1,16 +1,16 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v22",
+  "version": "2026-12-07-classic-v23",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
-    "navSubtitle": "University of Macau",
+    "navSubtitle": "PhD Candidate",
     "heroTitle": "Binghong Li",
     "photo": "assets/binghong-li.jpg",
     "email": "libinghong84@gmail.com",
     "lastUpdated": "2026-12-07",
     "footer": "(c) 2026 Binghong Li",
-    "heroKicker": "PhD Candidate · University of Macau",
-    "heroSummary": "Binghong Li is a PhD candidate at the University of Macau. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
+    "heroKicker": "PhD Candidate",
+    "heroSummary": "Binghong Li is a PhD candidate. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
     "cardSummary": "His research applies econometric methods to business and economic questions, with particular interests in industrial organization and the economics of artificial intelligence. He studies how information, technology, and market structure shape decisions and economic outcomes in marketing, financial markets, labor markets, and international trade."
   },
   "researchIntro": "I bring together quantitative marketing, natural language processing, and econometrics to study how information and algorithms shape decisions in digital and financial markets.",
@@ -152,13 +152,8 @@ window.SITE_CONTENT = {
       "year": "2026"
     }
   ],
-  "educationIntro": "Training in economics and quantitative marketing, followed by doctoral research at the University of Macau.",
+  "educationIntro": "Training in economics and quantitative marketing, followed by doctoral research.",
   "education": [
-    {
-      "label": "Doctoral Study",
-      "title": "University of Macau",
-      "description": "PhD candidate, with research interests in quantitative marketing, natural language processing, and econometrics."
-    },
     {
       "label": "Master of Science",
       "title": "The Hong Kong University of Science and Technology",
