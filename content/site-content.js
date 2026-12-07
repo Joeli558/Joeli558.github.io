@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v16",
+  "version": "2026-12-07-classic-v17",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -134,7 +134,8 @@ window.SITE_CONTENT = {
         "Portfolio holdings"
       ],
       "field": "Finance",
-      "subfield": "Behavioral Finance"
+      "subfield": "Behavioral Finance",
+      "pdf": "assets/papers/from-message-to-portfolio.pdf"
     },
     {
       "id": "when-technology-changes-what-employers-ask-for",
