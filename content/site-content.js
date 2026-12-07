@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v21",
+  "version": "2026-12-07-classic-v22",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -150,23 +150,6 @@ window.SITE_CONTENT = {
       "field": "Economics",
       "subfield": "Labor Economics",
       "year": "2026"
-    },
-    {
-      "id": "popularity-bias-recommenders",
-      "year": "2026",
-      "topic": "recsys",
-      "topicLabel": "Recommenders",
-      "status": "Conference Paper | Published",
-      "title": "Detection and Mitigation of Popularity Bias in E-Commerce Recommender Systems",
-      "meta": "Binghong Li, Yiheng Huang, Qian Tang | Big Data and Social Computing (BDSC 2026), Springer, CCIS 3086, pp. 221–233",
-      "doi": "10.1007/978-981-92-3734-0_16",
-      "overview": "This study combines bias diagnostics, training constraints, and re-ranking to reduce popularity bias and broaden product exposure in e-commerce recommender systems.",
-      "tags": [
-        "Popularity bias",
-        "Recommender systems"
-      ],
-      "field": "Marketing",
-      "subfield": "Recommender Systems"
     }
   ],
   "educationIntro": "Training in economics and quantitative marketing, followed by doctoral research at the University of Macau.",
@@ -214,7 +197,8 @@ window.SITE_CONTENT = {
     },
     {
       "title": "Detection and Mitigation of Popularity Bias in E-Commerce Recommender Systems",
-      "meta": "11th CAAI China National Conference on Big Data & Social Computing (BDSC 2026) · Chongqing, China · July 24–26, 2026 · Poster presentation"
+      "meta": "Binghong Li, Yiheng Huang, Qian Tang | 11th CAAI China National Conference on Big Data & Social Computing (BDSC 2026) · Chongqing, China · July 24–26, 2026 · Poster presentation | Springer, CCIS 3086, pp. 221–233",
+      "doi": "10.1007/978-981-92-3734-0_16"
     }
   ]
 };
