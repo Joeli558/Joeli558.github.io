@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v17",
+  "version": "2026-12-07-classic-v18",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -38,11 +38,11 @@ window.SITE_CONTENT = {
       "shortTitle": "Quantitative Marketing"
     },
     {
-      "title": "Natural Language Processing",
-      "description": "Text as data for business and economic research, with a focus on financial disclosure, communication, and machine-readable information.",
-      "focus": "Text",
-      "search": "machine",
-      "shortTitle": "NLP"
+      "title": "International Economics",
+      "description": "International trade and economic growth, with a focus on trade policy, export upgrading, and regional development.",
+      "focus": "Trade and Growth",
+      "search": "trade",
+      "shortTitle": "International Economics"
     },
     {
       "title": "Econometrics",
