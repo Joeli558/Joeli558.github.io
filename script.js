@@ -45,7 +45,6 @@ function renderPapers(papers, selector) {
     const title = element("p", "citation-title");
     title.append(linkedTitle(paper.title, paperLink(paper)));
     item.append(title, element("p", "citation-meta", paper.meta || ""));
-    if (paper.subfield) item.append(element("p", "citation-field", paper.subfield));
     return item;
   }));
 }
@@ -82,8 +81,9 @@ if (content) {
     }),
   );
   const papers = content.papers || [];
-  for (const field of ["Marketing", "Economics", "Finance"]) {
-    renderPapers(papers.filter((paper) => paper.field === field), `[data-field-papers="${field}"]`);
+  renderPapers(papers, "[data-publications]");
+  if (Array.isArray(content.conferences)) {
+    renderPapers(content.conferences, "[data-conference-presentations]");
   }
   document.querySelector("[data-education-list]")?.replaceChildren(
     ...(content.education || []).map((education) => {

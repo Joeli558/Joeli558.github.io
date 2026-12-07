@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-04-classic-v15",
+  "version": "2026-12-07-classic-v16",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -7,7 +7,7 @@ window.SITE_CONTENT = {
     "heroTitle": "Binghong Li",
     "photo": "assets/binghong-li.jpg",
     "email": "libinghong84@gmail.com",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-07",
     "footer": "(c) 2026 Binghong Li",
     "heroKicker": "PhD Candidate · University of Macau",
     "heroSummary": "Binghong Li is a PhD candidate at the University of Macau. He holds a Bachelor of Economics and earned his Master of Science at The Hong Kong University of Science and Technology (HKUST), with a focus on quantitative marketing.",
@@ -90,20 +90,6 @@ window.SITE_CONTENT = {
       "subfield": "Platform Economics"
     },
     {
-      "id": "when-technology-changes-what-employers-ask-for",
-      "topic": "labor",
-      "topicLabel": "Labor Economics",
-      "status": "Journal Article | Published",
-      "title": "When Technology Changes What Employers Ask For: Evidence from China",
-      "meta": "Binghong Li | Applied Economics Letters (2026) | ABS 1 · JCR Q3",
-      "doi": "10.1080/13504851.2026.2773559",
-      "overview": "",
-      "tags": [],
-      "field": "Economics",
-      "subfield": "Labor Economics",
-      "year": "2026"
-    },
-    {
       "id": "greener-loans-hidden-climate-risk",
       "year": "2026",
       "topic": "markets",
@@ -149,6 +135,20 @@ window.SITE_CONTENT = {
       ],
       "field": "Finance",
       "subfield": "Behavioral Finance"
+    },
+    {
+      "id": "when-technology-changes-what-employers-ask-for",
+      "topic": "labor",
+      "topicLabel": "Labor Economics",
+      "status": "Journal Article | Published",
+      "title": "When Technology Changes What Employers Ask For: Evidence from China",
+      "meta": "Binghong Li | Applied Economics Letters (2026) | ABS 1 · JCR Q3",
+      "doi": "10.1080/13504851.2026.2773559",
+      "overview": "",
+      "tags": [],
+      "field": "Economics",
+      "subfield": "Labor Economics",
+      "year": "2026"
     },
     {
       "id": "popularity-bias-recommenders",
@@ -205,5 +205,15 @@ window.SITE_CONTENT = {
   "contact": {
     "title": "Research collaboration and paper inquiries",
     "text": "I welcome conversations about quantitative marketing, natural language processing, econometrics, and related empirical research."
-  }
+  },
+  "conferences": [
+    {
+      "title": "Screening Before Adoption: Generative AI and the Codification of Entry-Level Hiring",
+      "meta": "AASLE 2026 Conference · Asian and Australasian Society of Labour Economics · National School of Development, Peking University, Beijing, China · December 10–12, 2026 · Scheduled presentation"
+    },
+    {
+      "title": "Detection and Mitigation of Popularity Bias in E-Commerce Recommender Systems",
+      "meta": "11th CAAI China National Conference on Big Data & Social Computing (BDSC 2026) · Chongqing, China · July 24–26, 2026 · Poster presentation"
+    }
+  ]
 };

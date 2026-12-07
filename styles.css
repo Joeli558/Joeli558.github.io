@@ -158,3 +158,12 @@ button:hover, .button:hover { background: #eee; color: #242424; }
 }
 
 .citation-field { margin: 3px 0 0; color: #555; font-size: 0.875rem; font-style: italic; }
+
+/* Compact academic citations on the home page. */
+#papers h2, #conferences h2 { margin-bottom: 12px; }
+.compact-citations { line-height: 1.45; }
+.compact-citations li { margin-bottom: 10px; padding-left: 3px; }
+.compact-citations li:last-child { margin-bottom: 0; }
+.compact-citations .citation-title { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.compact-citations .citation-meta { margin-top: 1px; font-size: 0.925rem; }
+.citation-note { margin: 10px 0 0; color: #666; font-size: 0.8rem; line-height: 1.4; }
