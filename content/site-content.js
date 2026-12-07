@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "version": "2026-12-07-classic-v19",
+  "version": "2026-12-07-classic-v20",
   "profile": {
     "name": "Binghong Li",
     "brandMark": "BL",
@@ -32,9 +32,9 @@ window.SITE_CONTENT = {
   "research": [
     {
       "title": "Quantitative Marketing",
-      "description": "Consumer behavior, digital platforms, and recommender systems. I study how algorithms shape attention, product discovery, and choice.",
-      "focus": "Choice",
-      "search": "recommender",
+      "description": "Bayesian statistics and causal inference in marketing, with a focus on consumer search models and industrial organization.",
+      "focus": "Bayesian Statistics, Causal Inference, Consumer Search and IO",
+      "search": "search",
       "shortTitle": "Quantitative Marketing"
     },
     {
