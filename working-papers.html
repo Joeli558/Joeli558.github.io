@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Working papers by Binghong Li in economic theory and international trade.">
+  <link rel="canonical" href="https://joeli558.github.io/working-papers.html">
+  <title>Working Papers | Binghong Li</title>
+  <link rel="stylesheet" href="styles.css?v=classic-v23">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="paper-header">
+      <h1>Binghong Li</h1>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#papers">Publications</a>
+        <a href="working-papers.html" aria-current="page">Working Papers</a>
+        <a href="index.html#conferences">Conference Presentations</a>
+        <a href="index.html#commentary">Public Commentary</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section aria-labelledby="working-papers-title">
+        <h2 id="working-papers-title">Working Papers</h2>
+        <ol class="citations">
+          <li>
+            <p class="citation-title"><strong>The Cost of Asking AI</strong></p>
+            <p class="citation-meta">Binghong Li · December 2026</p>
+            <p style="margin: 8px 0 4px;">A signaling model of AI consultation under career concerns. The paper examines why professionals may decline free, superior advice when consultation is observable, and how adviser design and auditing can mitigate this distortion.</p>
+            <p class="citation-meta" data-pdf="assets/papers/the-cost-of-asking-ai.pdf">PDF not yet available online.</p>
+          </li>
+          <li>
+            <p class="citation-title"><strong>Dynamic Economic Weights for Local Trade Reforms</strong></p>
+            <p class="citation-meta">Working paper</p>
+            <p style="margin: 8px 0 4px;">A dynamic framework for weighting trade-policy instruments by their contributions to export-generated output, accounting for exporter participation, evaluation horizons, and production linkages. The framework is illustrated using China's cross-border e-commerce pilot zones.</p>
+            <p class="citation-meta" data-pdf="assets/papers/dynamic-economic-weights-for-local-trade-reforms.pdf">PDF not yet available online.</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer><span>© 2026 Binghong Li</span><a href="index.html">Home</a></footer>
+  </div>
+  <script>
+    for (const item of document.querySelectorAll('[data-pdf]')) {
+      const url = item.dataset.pdf;
+      fetch(url, { method: 'HEAD', cache: 'no-cache' }).then(response => {
+        if (!response.ok || !response.headers.get('content-type')?.includes('application/pdf')) return;
+        const link = document.createElement('a');
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'PDF';
+        item.replaceChildren(link);
+      }).catch(() => {});
+    }
+  </script>
+</body>
+</html>
