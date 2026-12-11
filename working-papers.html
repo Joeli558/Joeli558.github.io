@@ -27,35 +27,21 @@
         <h2 id="working-papers-title">Working Papers</h2>
         <ol class="citations">
           <li>
-            <p class="citation-title"><strong>The Cost of Asking AI</strong></p>
+            <p class="citation-title"><strong><a href="assets/The_Cost_of_Asking_AI_Binghong_Li.pdf" target="_blank" rel="noopener noreferrer">The Cost of Asking AI</a></strong></p>
             <p class="citation-meta">Binghong Li · December 2026</p>
             <p style="margin: 8px 0 4px;">A signaling model of AI consultation under career concerns. The paper examines why professionals may decline free, superior advice when consultation is observable, and how adviser design and auditing can mitigate this distortion.</p>
-            <p class="citation-meta" data-pdf="assets/papers/the-cost-of-asking-ai.pdf">PDF not yet available online.</p>
+            <p class="citation-meta"><a href="assets/The_Cost_of_Asking_AI_Binghong_Li.pdf" target="_blank" rel="noopener noreferrer">PDF</a></p>
           </li>
           <li>
-            <p class="citation-title"><strong>Dynamic Economic Weights for Local Trade Reforms</strong></p>
+            <p class="citation-title"><strong><a href="assets/Local_Trade_Reforms_Final%20.pdf" target="_blank" rel="noopener noreferrer">Dynamic Economic Weights for Local Trade Reforms</a></strong></p>
             <p class="citation-meta">Working paper</p>
             <p style="margin: 8px 0 4px;">A dynamic framework for weighting trade-policy instruments by their contributions to export-generated output, accounting for exporter participation, evaluation horizons, and production linkages. The framework is illustrated using China's cross-border e-commerce pilot zones.</p>
-            <p class="citation-meta" data-pdf="assets/papers/dynamic-economic-weights-for-local-trade-reforms.pdf">PDF not yet available online.</p>
+            <p class="citation-meta"><a href="assets/Local_Trade_Reforms_Final%20.pdf" target="_blank" rel="noopener noreferrer">PDF</a></p>
           </li>
         </ol>
       </section>
     </main>
     <footer><span>© 2026 Binghong Li</span><a href="index.html">Home</a></footer>
   </div>
-  <script>
-    for (const item of document.querySelectorAll('[data-pdf]')) {
-      const url = item.dataset.pdf;
-      fetch(url, { method: 'HEAD', cache: 'no-cache' }).then(response => {
-        if (!response.ok || !response.headers.get('content-type')?.includes('application/pdf')) return;
-        const link = document.createElement('a');
-        link.href = url;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.textContent = 'PDF';
-        item.replaceChildren(link);
-      }).catch(() => {});
-    }
-  </script>
 </body>
 </html>
